@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unravel The Future | Burnley & East Lancs Resilience Network</title>
+    <style>
+        :root {
+            --bg: #050505;
+            --card: #0c0c0f;
+            --text-main: #d4d4d8;
+            --text-muted: #9ca3af;
+            --accent: #d4a373;  /* warm bronze */
+            --accent-soft: rgba(212, 163, 115, 0.12);
+            --border-subtle: #27272a;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 24px;
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            justify-content: centre;
+            align-items: centre;
+            min-height: 100vh;
+        }
+
+        .shell {
+            max-width: 640px;
+            width: 100%;
+        }
+
+        .card {
+            background: radial-gradient(circle at top left, #111827 0, #020617 55%);
+            border-radius: 12px;
+            padding: 40px 28px;
+            border: 1px solid var(--border-subtle);
+            box-shadow:
+                0 18px 35px rgba(0, 0, 0, 0.7),
+                0 0 0 1px rgba(15, 23, 42, 0.8);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                120deg,
+                rgba(212, 163, 115, 0.02),
+                transparent 60%
+            );
+            pointer-events: none;
+        }
+
+        h1 {
+            margin: 0 0 6px 0;
+            font-size: 1.4rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #f9fafb;
+        }
+
+        .sub-header {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--accent);
+            margin-bottom: 28px;
+        }
+
+        .tagline {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+            border-left: 3px solid var(--accent-soft);
+            padding-left: 12px;
+        }
+
+        p {
+            margin: 0 0 16px 0;
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+
+        .strong {
+            color: #f9fafb;
+            font-weight: 600;
+        }
+
+        .list-block {
+            margin: 12px 0 20px 0;
+            padding-left: 18px;
+        }
+
+        .list-block li {
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            color: var(--text-main);
+        }
+
+        .notice-box {
+            border-radius: 8px;
+            border: 1px solid var(--border-subtle);
+            background: linear-gradient(
+                135deg,
+                rgba(212, 163, 115, 0.06),
+                rgba(15, 23, 42, 0.95)
+            );
+            padding: 14px 14px 12px 14px;
+            font-size: 0.85rem;
+            color: var(--text-main);
+            margin: 20px 0;
+        }
+
+        .notice-title {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: var(--accent);
+            margin-bottom: 6px;
+        }
+
+        .cta-text {
+            margin-top: 16px;
+            font-size: 0.9rem;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 14px;
+            border-radius: 999px;
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            text-decoration: none;
+            padding: 11px 24px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            transition: all 0.18s ease-out;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        .btn:hover {
+            background: var(--accent);
+            color: #020617;
+            box-shadow: 0 0 18px rgba(212, 163, 115, 0.35);
+        }
+
+        .footer {
+            margin-top: 28px;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            border-top: 1px solid rgba(39, 39, 42, 0.8);
+            padding-top: 12px;
+        }
+
+        .footer span {
+            display: block;
+        }
+
+        @media (min-width: 640px) {
+            .card {
+                padding: 48px 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="shell">
+    <div class="card">
+        <h1>Unravel The Future</h1>
+        <div class="sub-header">Burnley &amp; East Lancashire Resilience Network</div>
+
+        <div class="tagline">
+            A small, local group for people who recognise that the next few decades will be harder – and would rather face that reality with neighbours than alone.
+        </div>
+
+        <p>
+            Many of us can see that our <span class="strong">climate</span>, <span class="strong">economy</span> and
+            <span class="strong">public services</span> are under increasing strain. Supply chains wobble, weather becomes less predictable,
+            and systems we once took for granted feel more fragile every year.
+        </p>
+
+        <p>
+            This space is for those who already sense this and want to respond in a grounded way – not with panic or denial, but with
+            <span class="strong">practical local resilience</span>.
+        </p>
+
+        <div class="notice-box">
+            <div class="notice-title">What We Are About</div>
+            <ul class="list-block">
+                <li>Neighbours in Burnley &amp; East Lancs building quiet, practical support networks.</li>
+                <li>Sharing skills: growing food, basic repairs, off-grid know-how, first aid and more.</li>
+                <li>Keeping an eye on local conditions – weather, services, supply issues – without hype.</li>
+                <li>Looking after our own wellbeing and one another as things get tougher.</li>
+            </ul>
+        </div>
+
+        <p>
+            This is <span class="strong">not</span> a party-political project and it is not about online arguments. It is for people who
+            understand the direction of travel and want to quietly prepare, connect and support others nearby.
+        </p>
+
+        <p class="cta-text">
+            If you live in <span class="strong">Burnley or the surrounding East Lancashire area</span> and would like to be in touch with a small group
+            of like-minded people:
+        </p>
+
+        <a href="mailto:unravel.burnley@proton.me?subject=East%20Lancs%20Resilience%20Network" class="btn">
+            Get in touch
+        </a>
+
+        <div class="footer">
+            <span>Local, volunteer-run, non-profit and non-political.</span>
+            <span>No mailing lists, no tracking – just a simple way to find others who see what you see.</span>
+        </div>
+    </div>
+</div>
+</body>
+</html>
